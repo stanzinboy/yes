@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yak Cafe | Home</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fdfaf6; /* Soft cream color */
+            color: #332c2b;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .about-section {
+            max-width: 600px;
+            padding: 20px;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        /* The three straight lines (Navigation) */
+        .nav-container {
+            width: 250px;
+        }
+
+        .nav-link {
+            display: block;
+            text-decoration: none;
+            color: #332c2b;
+            font-weight: bold;
+            font-size: 1.2rem;
+            padding: 15px 0;
+            border-top: 2px solid #332c2b; /* The straight line */
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:last-child {
+            border-bottom: 2px solid #332c2b; /* Bottom line for the last item */
+        }
+
+        .nav-link:hover {
+            letter-spacing: 5px;
+            background-color: #eeebe7;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>YAK CAFE</h1>
+    </header>
+
+    <main class="about-section">
+        <h2>About Us</h2>
+        <p>
+            Welcome to Yak Cafe. Inspired by the high altitudes and the resilient spirit of the mountains, 
+            we bring you the boldest roasts and the warmest atmosphere in town. Whether you're here for 
+            a quick peak-performance espresso or a long trek through a good book, our doors are open.
+        </p>
+    </main>
+
+    <nav class="nav-container">
+        <a href="#services" class="nav-link">OUR SERVICE</a>
+        <a href="#menu" class="nav-link">MENU</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+    </nav>
+
+</body>
+</html>
